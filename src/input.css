@@ -8,6 +8,12 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Gochi Hand";
+  src: url("fonts/gochi-hand-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+
 /* Each service owns one colour, used everywhere that service appears. */
 @theme {
   --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
@@ -62,3 +68,24 @@
 .node .sub { fill: var(--color-muted); font-size: 15px; font-weight: 400; }
 .node circle { fill: var(--color-flow); }
 .link { fill: none; stroke: var(--color-flow); stroke-width: 2.5; }
+
+/* Handwriting and footer doodles */
+.hand { font-family: "Gochi Hand", cursive; }
+.doodles { fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.d-line { stroke: #8390ab; }
+.d-blue { stroke: #93a8ff; }
+.d-orange { stroke: #ff9d7d; }
+.d-green { stroke: #74dbb7; }
+.d-fill { fill: var(--color-ink); }
+.d-dot { fill: currentColor; stroke: none; }
+.d-orange .d-dot { fill: #ff9d7d; }
+.d-green .d-dot { fill: #74dbb7; }
+.d-text { fill: #fff; font-size: 27px; }
+.arm { transform-box: fill-box; transform-origin: 0% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .seen .arm, .doodles:hover .arm { animation: wave .35s ease-in-out 8 alternate; }
+  .seen .suds { animation: bob 1.2s ease-in-out 4 alternate; }
+  .seen .steam { animation: bob 1.6s ease-in-out 3 alternate; }
+  @keyframes wave { to { transform: rotate(18deg); } }
+  @keyframes bob { to { transform: translateY(-6px); } }
+}
