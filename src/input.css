@@ -1,0 +1,64 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+/* Each service owns one colour, used everywhere that service appears. */
+@theme {
+  --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #131a2b;
+  --color-muted: #536079;
+  --color-line: #dce1ea;
+  --color-mist: #f3f5f9;
+  --color-flow: #2b50e8;
+  --color-chat: #e4572e;
+  --color-web: #0b8f6a;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  :focus-visible { outline: 3px solid var(--color-flow); outline-offset: 3px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center rounded-lg px-6 text-base font-semibold transition-colors; }
+  .btn-primary { @apply bg-ink text-white hover:bg-flow; }
+  .btn-secondary { @apply border border-ink/25 bg-white text-ink hover:border-ink; }
+  .section-title { @apply text-3xl font-semibold tracking-tight text-balance sm:text-4xl; }
+  .pill { @apply rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium whitespace-nowrap xl:px-2.5; }
+  .pill-sm { @apply rounded-full bg-mist px-2.5 py-1 text-xs font-medium text-ink; }
+  .tag { @apply inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 text-xs font-semibold; }
+  .dot { @apply size-2 shrink-0 rounded-full bg-current; }
+  .card { @apply flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm shadow-ink/5; }
+  .visual { @apply relative aspect-video overflow-hidden bg-mist; container-type: inline-size; }
+  .caption { @apply border-y border-line px-5 py-2 text-xs text-muted sm:px-6; }
+  .label { @apply text-sm font-semibold; }
+}
+
+/* Hero lines draw themselves once on load. */
+.wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .wires { animation: reveal 1.4s cubic-bezier(.4, 0, .2, 1) both; }
+  @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Before/after slider */
+.compare { --pos: 43%; }
+.compare .after { clip-path: inset(0 0 0 var(--pos)); }
+.compare .handle { left: var(--pos); }
+.compare input { touch-action: pan-y; }
+.compare input:focus-visible ~ .handle { outline: 3px solid var(--color-flow); outline-offset: 2px; }
+
+/* Workflow diagrams */
+.node rect { fill: #fff; stroke: #c9d1de; stroke-width: 1.5; }
+.node text { fill: var(--color-ink); font-size: 18px; font-weight: 600; }
+.node .sub { fill: var(--color-muted); font-size: 15px; font-weight: 400; }
+.node circle { fill: var(--color-flow); }
+.link { fill: none; stroke: var(--color-flow); stroke-width: 2.5; }
