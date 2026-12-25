@@ -55,42 +55,52 @@
         <article class="card">
           <!-- VISUAL: replace what is inside this div with
                <img src="your-file.png" alt="Describe it" class="size-full object-cover"> -->
-          <div class="visual"><svg viewBox="0 0 640 360" class="size-full" role="img" aria-label="Diagram: a web form lead is scored by AI, then sent to sales or to a follow-up email"><path class="link" d="M184 180H238"/><path class="link" d="M402 180C432 180 426 96 456 96"/><path class="link" d="M402 180C432 180 426 264 456 264"/><g class="node"><rect x="20" y="144" width="164" height="72" rx="10"/><circle cx="40" cy="171" r="5"/><text x="54" y="177">New lead</text><text class="sub" x="54" y="199">Website form</text></g><g class="node"><rect x="238" y="144" width="164" height="72" rx="10"/><circle cx="258" cy="171" r="5"/><text x="272" y="177">Score lead</text><text class="sub" x="272" y="199">AI check</text></g><g class="node"><rect x="456" y="60" width="164" height="72" rx="10"/><circle cx="476" cy="87" r="5"/><text x="490" y="93">Good fit</text><text class="sub" x="490" y="115">Sales + CRM</text></g><g class="node"><rect x="456" y="228" width="164" height="72" rx="10"/><circle cx="476" cy="255" r="5"/><text x="490" y="261">Not yet</text><text class="sub" x="490" y="283">Email series</text></g></svg></div>
-          <p class="caption">Placeholder for a workflow screenshot</p>
+          <div class="visual"><svg viewBox="0 0 640 360" class="size-full" role="img" aria-label="Workflow: a quote form is read by AI, urgent jobs text the on-call technician, and routine jobs join the morning call list">
+              <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ccd3df"/></pattern></defs>
+              <rect width="640" height="360" fill="url(#grid)"/>
+              <g class="link"><path d="M112 165H188M252 165H328M392 165C450 165 430 88 508 88M392 165C450 165 430 250 508 250"/></g>
+              <g><rect x="48" y="133" width="64" height="64" rx="12" fill="#fff" stroke="#b9c2d2" stroke-width="1.5"/><g transform="translate(66 151)" fill="none" stroke="#2b50e8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h20v24H4zM9 9h10M9 14h10M9 19h5"/></g><text x="80" y="218" text-anchor="middle" font-size="16" font-weight="600" fill="#131a2b">Quote form</text><text x="80" y="237" text-anchor="middle" font-size="14" fill="#536079">new entry</text></g><g><rect x="188" y="133" width="64" height="64" rx="12" fill="#fff" stroke="#b9c2d2" stroke-width="1.5"/><g transform="translate(206 151)" fill="none" stroke="#2b50e8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h22v15H13l-6 6v-6H3zM9 12h.1M14 12h.1M19 12h.1"/></g><text x="220" y="218" text-anchor="middle" font-size="16" font-weight="600" fill="#131a2b">Read message</text><text x="220" y="237" text-anchor="middle" font-size="14" fill="#536079">OpenAI</text></g><g><rect x="328" y="133" width="64" height="64" rx="12" fill="#fff" stroke="#b9c2d2" stroke-width="1.5"/><g transform="translate(346 151)" fill="none" stroke="#2b50e8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h8M11 14l8-8h6M11 14l8 8h6"/></g><text x="360" y="218" text-anchor="middle" font-size="16" font-weight="600" fill="#131a2b">Urgent?</text><text x="360" y="237" text-anchor="middle" font-size="14" fill="#536079">no heat, leak</text></g><g><rect x="508" y="56" width="64" height="64" rx="12" fill="#fff" stroke="#b9c2d2" stroke-width="1.5"/><g transform="translate(526 74)" fill="none" stroke="#e4572e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h12v24H8zM13 22h2"/></g><text x="540" y="141" text-anchor="middle" font-size="16" font-weight="600" fill="#131a2b">Text on-call tech</text><text x="540" y="160" text-anchor="middle" font-size="14" fill="#536079">right away</text></g><g><rect x="508" y="218" width="64" height="64" rx="12" fill="#fff" stroke="#b9c2d2" stroke-width="1.5"/><g transform="translate(526 236)" fill="none" stroke="#2b50e8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h2M3 14h2M3 22h2M10 6h15M10 14h15M10 22h15"/></g><text x="540" y="303" text-anchor="middle" font-size="16" font-weight="600" fill="#131a2b">Morning call list</text><text x="540" y="322" text-anchor="middle" font-size="14" fill="#536079">Google Sheet</text></g>
+              <g font-size="14" font-weight="600" fill="#131a2b"><text x="418" y="92">yes</text><text x="418" y="252">no</text></g>
+            </svg></div>
+          <p class="caption">Illustration of the workflow</p>
           <div class="flex flex-1 flex-col p-5 sm:p-6">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="tag"><span class="dot text-flow"></span>Automation</span>
               <span class="text-xs text-muted">Sample project</span>
             </div>
-            <h3 class="mt-4 text-xl font-semibold tracking-tight">Lead qualification pipeline</h3>
+            <h3 class="mt-4 text-xl font-semibold tracking-tight">Sorting after-hours requests for a heating company</h3>
             <p class="label mt-4">The bottleneck</p>
-            <p class="mt-1 text-muted">New leads sat in a shared inbox for hours while someone copied them into the CRM by hand.</p>
+            <p class="mt-1 text-muted">“No heat” emergencies and routine quotes landed in the same inbox, and nobody read them until the office opened at 8.</p>
             <p class="label mt-4">The fix</p>
-            <p class="mt-1 text-muted">An n8n workflow scores each form submission with AI and sends it to the right place, so good leads reach sales in minutes.</p>
+            <p class="mt-1 text-muted">An n8n workflow reads each request, texts the on-call technician if it’s urgent, and adds the rest to a morning call list.</p>
             <ul class="mt-auto flex flex-wrap gap-2 pt-6" aria-label="Tools used"><li class="pill-sm">n8n</li><li class="pill-sm">OpenAI</li><li class="pill-sm">REST APIs</li></ul>
           </div>
         </article>
         <article class="card">
           <!-- VISUAL: replace what is inside this div with
                <img src="your-file.png" alt="Describe it" class="size-full object-cover"> -->
-          <div class="visual">
-            <div class="flex size-full flex-col justify-center gap-[2.2cqw] px-[9cqw] text-[max(11px,2.7cqw)] leading-snug" role="img" aria-label="Example chat: a customer asks about a return at 11:42 pm and the bot answers right away">
-              <p class="text-center text-muted">11:42 pm</p>
-              <p class="max-w-[75%] self-end rounded-2xl rounded-br-sm bg-ink px-[2.6cqw] py-[1.6cqw] text-white">Can I return shoes I bought last week?</p>
-              <p class="max-w-[80%] self-start rounded-2xl rounded-bl-sm border border-line bg-white px-[2.6cqw] py-[1.6cqw]">Yes, if they’re unworn. Want me to email you a return label?</p>
-              <p class="max-w-[75%] self-end rounded-2xl rounded-br-sm bg-ink px-[2.6cqw] py-[1.6cqw] text-white">Yes please</p>
+          <div class="visual"><div class="flex size-full items-end justify-center px-[6cqw] pt-[4cqw] text-[max(10.5px,2.5cqw)] leading-snug" role="img" aria-label="Example chat: a customer asks where order 1048 is, and the bot looks it up and replies with the delivery day">
+              <div class="flex h-full w-full max-w-[80cqw] flex-col rounded-t-xl border border-b-0 border-line bg-white">
+                <div class="flex items-center justify-between border-b border-line px-[3cqw] py-[1.6cqw]"><span class="font-semibold">Order help</span><span class="text-muted">Sun 10:52 pm</span></div>
+                <div class="flex flex-1 flex-col justify-center gap-[1.6cqw] px-[3cqw]">
+                  <p class="self-end rounded-lg bg-ink px-[2.2cqw] py-[1.1cqw] text-white">hi wheres my order, its #1048</p>
+                  <div class="self-start rounded-lg bg-mist px-[2.2cqw] py-[1.3cqw]">Found it. It shipped Friday and should reach you Tuesday.
+                    <span class="mt-[1cqw] flex justify-between gap-[3cqw] border-t border-line pt-[1cqw] text-muted"><span>2 × Fig candle, 8 oz</span><span class="font-semibold text-ink">In transit</span></span></div>
+                  <p class="self-end rounded-lg bg-ink px-[2.2cqw] py-[1.1cqw] text-white">ok and if a jar shows up cracked?</p>
+                </div>
+              </div>
             </div></div>
-          <p class="caption">Placeholder for a chatbot demo GIF</p>
+          <p class="caption">Illustration of the chat</p>
           <div class="flex flex-1 flex-col p-5 sm:p-6">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="tag"><span class="dot text-chat"></span>AI Chatbot</span>
               <span class="text-xs text-muted">Sample project</span>
             </div>
-            <h3 class="mt-4 text-xl font-semibold tracking-tight">24/7 customer support bot</h3>
+            <h3 class="mt-4 text-xl font-semibold tracking-tight">A “where’s my order?” bot for a candle shop</h3>
             <p class="label mt-4">The bottleneck</p>
-            <p class="mt-1 text-muted">The same shipping and returns questions filled the inbox every night and weekend.</p>
+            <p class="mt-1 text-muted">The owner spent evenings on their phone, typing out the same shipping updates and cracked-jar replies.</p>
             <p class="label mt-4">The fix</p>
-            <p class="mt-1 text-muted">A Botpress bot answers from the store’s own help pages at any hour and hands anything tricky to a person.</p>
+            <p class="mt-1 text-muted">A Botpress bot looks up the order in Shopify, answers from the shop’s own policy, and passes damaged items to the owner.</p>
             <ul class="mt-auto flex flex-wrap gap-2 pt-6" aria-label="Tools used"><li class="pill-sm">Botpress</li><li class="pill-sm">Claude</li><li class="pill-sm">Shopify</li></ul>
           </div>
         </article>
@@ -100,21 +110,17 @@
           <div class="visual">
             <div class="compare size-full" data-compare>
               <!-- BEFORE: swap for <img class="absolute inset-0 size-full object-cover"> -->
-              <div class="absolute inset-0 bg-[#d9d4c3] font-[Times,serif] text-[2.4cqw] leading-tight text-[#222]" aria-hidden="true">
-                <div class="bg-[#7a1f1f] p-[1.6cqw] text-center text-[4.4cqw] font-bold text-[#ffe97a]">WELCOME TO OUR WEBSITE!!</div>
-                <div class="flex justify-around bg-[#444] p-[1cqw] text-[#9fc3ff] underline"><span>Home</span><span>About</span><span>News</span><span>Links</span><span>Gallery</span><span>Misc</span></div>
-                <div class="grid grid-cols-3 gap-[2cqw] p-[2cqw]">
-                  <div class="border border-[#888] bg-[#efe9d2] p-[1.4cqw]"><b>Latest News</b><br>Page updated. Please check back soon for more updates to this page.<br><br><u>Click here</u><br><u>Click here</u><br><u>More info</u></div>
-                  <div class="p-[1cqw]">We offer many services for all of your needs. Please scroll down to read about our history, mission, and full list of services, or call during office hours.</div>
-                  <div class="border border-[#888] bg-[#c8d6c0] p-[1.4cqw] text-center"><b>SPECIAL OFFER</b><br><br>Image loading…<br><br><u>See details</u></div>
-                </div>
+              <div class="absolute inset-0 bg-[#fdf6fa] font-[Verdana,sans-serif] text-[2.1cqw] leading-snug text-[#444]" aria-hidden="true">
+                <div class="flex items-center justify-between bg-[#8e5aa8] px-[2.4cqw] py-[1.5cqw] text-white"><span class="font-[cursive] text-[3.6cqw]">Mobile Dog Grooming</span><span>Menu ▾</span></div>
+                <div class="px-[2.4cqw] pt-[1.8cqw]"><b class="text-[2.7cqw] text-[#8e5aa8]">Welcome to our website!</b><br>We are a mobile grooming service. We come to you!<br>For prices please download our <u class="text-[#2a5db0]">Price-List-FINAL-v2.pdf</u></div>
+                <div class="mt-[1.8cqw] grid grid-cols-4 gap-[1cqw] px-[2.4cqw]"><div class="aspect-square border border-[#c9b3d3] bg-[#d9c7b0]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#e9e3ea]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#c3b09a]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#e9e3ea]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#e9e3ea]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#cdbfae]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#e9e3ea]"></div><div class="aspect-square border border-[#c9b3d3] bg-[#e9e3ea]"></div></div>
               </div>
               <!-- AFTER: swap for <img class="after absolute inset-0 size-full object-cover"> -->
-              <div class="after absolute inset-0 bg-white" aria-hidden="true">
-                <div class="flex items-center justify-between px-[5cqw] py-[2.6cqw] text-[2.4cqw] font-semibold"><span>Your business</span><span class="rounded-[1cqw] bg-web px-[2.4cqw] py-[1.1cqw] text-white">Book now</span></div>
-                <div class="grid grid-cols-2 items-center gap-[7cqw] px-[5cqw] pt-[3cqw]">
-                  <div><div class="text-[5cqw] leading-[1.08] font-semibold tracking-tight">Same-day repairs, done right.</div><div class="mt-[2cqw] text-[2.4cqw] text-muted">Pick a time. We’ll take it from there.</div></div>
-                  <div class="order-first aspect-4/3 rounded-[2cqw] bg-web/15 p-[3cqw]"><div class="size-full rounded-[1.4cqw] bg-web/35"></div></div>
+              <div class="after absolute inset-0 bg-white text-[2.4cqw]" aria-hidden="true">
+                <div class="flex items-center justify-between border-b border-line px-[4cqw] py-[2cqw]"><span class="font-semibold">Mobile Dog Grooming</span><span class="rounded-[1cqw] bg-web px-[2.4cqw] py-[1.1cqw] font-semibold text-white">Book a visit</span></div>
+                <div class="grid grid-cols-2 gap-[5cqw] px-[4cqw] pt-[3.4cqw]">
+                  <div><div class="text-[4.6cqw] leading-[1.1] font-semibold tracking-tight">Dog grooming in your driveway.</div><div class="mt-[1.8cqw] text-muted">Tuesday to Saturday, 8 to 5.</div></div>
+                  <div><div class="mb-[1cqw] font-semibold">Prices</div><div class="flex justify-between border-t border-line py-[1.2cqw]"><span>Small dog</span><span class="font-semibold">$65</span></div><div class="flex justify-between border-t border-line py-[1.2cqw]"><span>Medium dog</span><span class="font-semibold">$80</span></div><div class="flex justify-between border-t border-line py-[1.2cqw]"><span>Large dog</span><span class="font-semibold">$95</span></div><div class="flex justify-between border-t border-line py-[1.2cqw]"><span>Nail trim</span><span class="font-semibold">$20</span></div></div>
                 </div>
               </div>
               <span class="pointer-events-none absolute bottom-3 left-3 rounded-md bg-ink px-2 py-1 text-xs font-semibold text-white">Before</span>
@@ -126,35 +132,40 @@
                 </span>
               </div>
             </div></div>
-          <p class="caption">Placeholder for before/after images. Drag to compare.</p>
+          <p class="caption">Illustrated before and after. Drag to compare.</p>
           <div class="flex flex-1 flex-col p-5 sm:p-6">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="tag"><span class="dot text-web"></span>Web Renovation</span>
               <span class="text-xs text-muted">Sample project</span>
             </div>
-            <h3 class="mt-4 text-xl font-semibold tracking-tight">Slow landing page overhaul</h3>
+            <h3 class="mt-4 text-xl font-semibold tracking-tight">A booking page for a mobile dog groomer</h3>
             <p class="label mt-4">The bottleneck</p>
-            <p class="mt-1 text-muted">Paid ads sent people to a cluttered page so slow that many left before it loaded.</p>
+            <p class="mt-1 text-muted">Prices were hidden in a PDF, and the homepage loaded a wall of full-size photos before anyone could find how to book.</p>
             <p class="label mt-4">The fix</p>
-            <p class="mt-1 text-muted">Moving it from WordPress to Webflow, with lighter images and one clear button, made it load quickly and work properly on phones.</p>
+            <p class="mt-1 text-muted">I moved it from WordPress to Webflow, put prices on the page, shrank the photos, and kept a Book button in view.</p>
             <ul class="mt-auto flex flex-wrap gap-2 pt-6" aria-label="Tools used"><li class="pill-sm">WordPress</li><li class="pill-sm">Webflow</li></ul>
           </div>
         </article>
         <article class="card">
           <!-- VISUAL: replace what is inside this div with
                <img src="your-file.png" alt="Describe it" class="size-full object-cover"> -->
-          <div class="visual"><svg viewBox="0 0 640 360" class="size-full" role="img" aria-label="Diagram: store orders sync to accounting, with a check that retries failures and sends an alert"><path class="link" d="M184 96H238"/><path class="link" d="M402 96H456"/><path class="link" d="M320 132V228"/><path class="link" d="M402 264H456"/><g class="node"><rect x="20" y="60" width="164" height="72" rx="10"/><circle cx="40" cy="87" r="5"/><text x="54" y="93">New order</text><text class="sub" x="54" y="115">Online store</text></g><g class="node"><rect x="238" y="60" width="164" height="72" rx="10"/><circle cx="258" cy="87" r="5"/><text x="272" y="93">Sync order</text><text class="sub" x="272" y="115">Make.com</text></g><g class="node"><rect x="456" y="60" width="164" height="72" rx="10"/><circle cx="476" cy="87" r="5"/><text x="490" y="93">Recorded</text><text class="sub" x="490" y="115">Accounting</text></g><g class="node"><rect x="238" y="228" width="164" height="72" rx="10"/><circle cx="258" cy="255" r="5"/><text x="272" y="261">Retry</text><text class="sub" x="272" y="283">Python check</text></g><g class="node"><rect x="456" y="228" width="164" height="72" rx="10"/><circle cx="476" cy="255" r="5"/><text x="490" y="261">Alert</text><text class="sub" x="490" y="283">If still stuck</text></g></svg></div>
-          <p class="caption">Placeholder for a workflow screenshot</p>
+          <div class="visual"><div class="flex size-full items-center px-[5cqw] text-[max(10px,2.5cqw)]">
+              <div class="w-full overflow-hidden rounded-lg border border-line bg-white">
+                <p class="flex justify-between px-[2.6cqw] py-[1.5cqw] font-semibold"><span>Nightly check</span><span class="font-normal text-muted">1 to review</span></p>
+                <table class="w-full"><thead><tr class="border-t border-line bg-mist text-muted"><th class="py-[1cqw] pl-[2.6cqw] text-left font-medium">Order</th><th class="text-right font-medium">Shopify</th><th class="text-right font-medium">QuickBooks</th><th class="pr-[2.6cqw] text-right font-medium">Result</th></tr></thead><tbody><tr class="border-t border-line"><td class="py-[1.25cqw] pl-[2.6cqw]">#2291</td><td class="text-right tabular-nums">$84.00</td><td class="text-right tabular-nums">$84.00</td><td class="pr-[2.6cqw] text-right font-semibold">Match</td></tr><tr class="border-t border-line"><td class="py-[1.25cqw] pl-[2.6cqw]">#2292</td><td class="text-right tabular-nums">$46.00</td><td class="text-right tabular-nums">$46.00</td><td class="pr-[2.6cqw] text-right font-semibold">Match</td></tr><tr class="border-t border-line"><td class="py-[1.25cqw] pl-[2.6cqw]">#2293 refund</td><td class="text-right tabular-nums">−$18.50</td><td class="text-right tabular-nums text-[#b23a16]">missing</td><td class="pr-[2.6cqw] text-right font-semibold">Added</td></tr><tr class="border-t border-line"><td class="py-[1.25cqw] pl-[2.6cqw]">#2294</td><td class="text-right tabular-nums">$129.00</td><td class="text-right tabular-nums">$129.00</td><td class="pr-[2.6cqw] text-right font-semibold">Match</td></tr><tr class="border-t border-line bg-chat/10"><td class="py-[1.25cqw] pl-[2.6cqw]">#2295 refund</td><td class="text-right tabular-nums">−$32.00</td><td class="text-right tabular-nums text-[#b23a16]">−$23.00</td><td class="pr-[2.6cqw] text-right font-semibold">Needs a look</td></tr></tbody></table>
+              </div>
+            </div></div>
+          <p class="caption">Illustration of the nightly report</p>
           <div class="flex flex-1 flex-col p-5 sm:p-6">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="tag"><span class="dot text-flow"></span>Automation</span>
               <span class="text-xs text-muted">Sample project</span>
             </div>
-            <h3 class="mt-4 text-xl font-semibold tracking-tight">Order sync repair</h3>
+            <h3 class="mt-4 text-xl font-semibold tracking-tight">Getting refunds from Shopify into QuickBooks</h3>
             <p class="label mt-4">The bottleneck</p>
-            <p class="mt-1 text-muted">The link between the store and the books kept failing silently, so orders went missing.</p>
+            <p class="mt-1 text-muted">A Zapier setup copied sales across but skipped partial refunds, so the books never matched at month end.</p>
             <p class="label mt-4">The fix</p>
-            <p class="mt-1 text-muted">A rebuilt Make.com sync retries failed orders with a Python check and sends an alert if one still needs attention.</p>
+            <p class="mt-1 text-muted">A Make.com rebuild copies refunds too, and a nightly Python check lists any order where the two sides disagree.</p>
             <ul class="mt-auto flex flex-wrap gap-2 pt-6" aria-label="Tools used"><li class="pill-sm">Make.com</li><li class="pill-sm">Python</li><li class="pill-sm">Shopify</li><li class="pill-sm">REST APIs</li></ul>
           </div>
         </article>
